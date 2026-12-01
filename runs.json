@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261201T110023Z",
+   "at": "2026-12-01T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "9d2a11556801",
+   "previousVersion": "b402b8287ce8",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1074 | fichas: 450 | sin ficha: 53 | actualizado: 30/11/2026\nrenombradas, enlazadas a su ficha (1):\n  xpeng-g9_performance_awd_94_6_kwh → xpeng__g9\ncambios (2):\n  + xpeng-g9_performance_awd_94_6_kwh — U$S 71.990\n  - xpeng-g9_performance_awd_98_kwh",
+   "commit": "29547b40efbb9f7063df14fddfee144c687bb0b9",
+   "durationMs": 11013
+  },
+  {
    "id": "20261130T110023Z",
    "at": "2026-11-30T11:00:23+00:00",
    "event": "schedule",
