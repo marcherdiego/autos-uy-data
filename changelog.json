@@ -1,6 +1,42 @@
 {
  "entries": [
   {
+   "at": "2026-12-01T11:00:27+00:00",
+   "runId": "20261201T110023Z",
+   "dataVersion": "9d2a11556801",
+   "previousVersion": "b402b8287ce8",
+   "sourceUpdatedAt": "30/11/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1074,
+    "models": 450,
+    "withoutModel": 53
+   },
+   "added": [
+    {
+     "id": "xpeng-g9_performance_awd_94_6_kwh",
+     "brand": "XPeng",
+     "name": "G9 Performance AWD (94,6 kWh)",
+     "priceUsd": 71990
+    }
+   ],
+   "removed": [
+    {
+     "id": "xpeng-g9_performance_awd_98_kwh",
+     "brand": "XPeng",
+     "name": "G9 Performance AWD (98 kWh)",
+     "priceUsd": 71990
+    }
+   ],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-11-27T11:00:27+00:00",
    "runId": "20261127T110023Z",
    "dataVersion": "b402b8287ce8",
