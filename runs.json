@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261202T110023Z",
+   "at": "2026-12-02T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "3095fb5f893e",
+   "previousVersion": "9d2a11556801",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1079 | fichas: 450 | sin ficha: 58 | actualizado: 30/11/2026\ncambios (5):\n  + nissan-frontier_pro_phev_le_4wd_4dht — U$S 64.990\n  + nissan-frontier_pro_phev_pro_4wd_4dht — U$S 69.990\n  + omoda_jaecoo-omoda_4_ev_comfort_67_kwh — U$S 25.990\n  + omoda_jaecoo-omoda_4_ev_luxury_67_kwh — U$S 27.990\n  + riddara-rd6_eco_55_rwd_55_kwh — U$S 29.990",
+   "commit": "7fc20b3b3a14a602dce3a337d95d68a0a30616dc",
+   "durationMs": 10282
+  },
+  {
    "id": "20261201T110023Z",
    "at": "2026-12-01T11:00:23+00:00",
    "event": "schedule",
