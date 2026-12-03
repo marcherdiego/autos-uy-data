@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261203T110023Z",
+   "at": "2026-12-03T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "07045aa67e0b",
+   "previousVersion": "3095fb5f893e",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1080 | fichas: 449 | sin ficha: 60 | actualizado: 30/11/2026\nrenombradas, enlazadas a su ficha (1):\n  bmw-i7_m70_xdrive_112_4_kwh → bmw__i7\ncambios (6):\n  + bmw-i7_m70_xdrive_112_4_kwh — U$S 245.990\n  + suzuki-e_vitara_gl_fwd_61_kwh — U$S 35.990\n  + suzuki-e_vitara_glx_fwd_61_kwh — U$S 37.990\n  - bmw-i7_m70_xdrive_105_7_kwh\n  - peugeot-e_2008_gt_62_kwh\n  ~ fiat-600e_54_kwh — 37990 -> 32990",
+   "commit": "09be098efcf659419b72d8cbc239e1c42aabf72f",
+   "durationMs": 10277
+  },
+  {
    "id": "20261202T110023Z",
    "at": "2026-12-02T11:00:23+00:00",
    "event": "schedule",
