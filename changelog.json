@@ -1,6 +1,70 @@
 {
  "entries": [
   {
+   "at": "2026-12-03T11:00:26+00:00",
+   "runId": "20261203T110023Z",
+   "dataVersion": "07045aa67e0b",
+   "previousVersion": "3095fb5f893e",
+   "sourceUpdatedAt": "30/11/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1080,
+    "models": 449,
+    "withoutModel": 60
+   },
+   "added": [
+    {
+     "id": "bmw-i7_m70_xdrive_112_4_kwh",
+     "brand": "BMW",
+     "name": "i7 M70 xDrive (112,4 kWh)",
+     "priceUsd": 245990
+    },
+    {
+     "id": "suzuki-e_vitara_gl_fwd_61_kwh",
+     "brand": "Suzuki",
+     "name": "e Vitara GL FWD (61 kWh)",
+     "priceUsd": 35990
+    },
+    {
+     "id": "suzuki-e_vitara_glx_fwd_61_kwh",
+     "brand": "Suzuki",
+     "name": "e Vitara GLX FWD (61 kWh)",
+     "priceUsd": 37990
+    }
+   ],
+   "removed": [
+    {
+     "id": "bmw-i7_m70_xdrive_105_7_kwh",
+     "brand": "BMW",
+     "name": "i7 M70 xDrive (105,7 kWh)",
+     "priceUsd": 229990
+    },
+    {
+     "id": "peugeot-e_2008_gt_62_kwh",
+     "brand": "Peugeot",
+     "name": "E-2008 GT (62 kWh)",
+     "priceUsd": 45990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "fiat-600e_54_kwh",
+     "brand": "Fiat",
+     "name": "600e (54 kWh)",
+     "priceUsd": 32990,
+     "from": 37990
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": [
+    "peugeot__2008__electrico"
+   ]
+  },
+  {
    "at": "2026-12-02T11:00:27+00:00",
    "runId": "20261202T110023Z",
    "dataVersion": "3095fb5f893e",
