@@ -1,6 +1,68 @@
 {
  "entries": [
   {
+   "at": "2026-12-04T11:00:27+00:00",
+   "runId": "20261204T110023Z",
+   "dataVersion": "4e650bf5ace7",
+   "previousVersion": "07045aa67e0b",
+   "sourceUpdatedAt": "30/11/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1078,
+    "models": 448,
+    "withoutModel": 62
+   },
+   "added": [
+    {
+     "id": "suzuki-swift_hybrid_1_2_gl_cvt",
+     "brand": "Suzuki",
+     "name": "Swift Hybrid 1.2 GL CVT",
+     "priceUsd": 18990
+    },
+    {
+     "id": "suzuki-swift_hybrid_1_2_gl_m_t",
+     "brand": "Suzuki",
+     "name": "Swift Hybrid 1.2 GL M/T",
+     "priceUsd": 16990
+    }
+   ],
+   "removed": [
+    {
+     "id": "peugeot-landtrek_2_2_bluehdi_action_4x4_bva6",
+     "brand": "Peugeot",
+     "name": "Landtrek 2.2 BlueHDi Action 4x4 BVA6",
+     "priceUsd": 58990
+    },
+    {
+     "id": "peugeot-landtrek_2_2_bluehdi_active_4x2_bvm6",
+     "brand": "Peugeot",
+     "name": "Landtrek 2.2 BlueHDi Active 4x2 BVM6",
+     "priceUsd": 46990
+    },
+    {
+     "id": "peugeot-landtrek_2_2_bluehdi_active_4x4_bva6",
+     "brand": "Peugeot",
+     "name": "Landtrek 2.2 BlueHDi Active 4x4 BVA6",
+     "priceUsd": 53990
+    },
+    {
+     "id": "peugeot-landtrek_2_2_bluehdi_active_4x4_bvm6",
+     "brand": "Peugeot",
+     "name": "Landtrek 2.2 BlueHDi Active 4x4 BVM6",
+     "priceUsd": 51990
+    }
+   ],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": [
+    "peugeot__landtrek"
+   ]
+  },
+  {
    "at": "2026-12-03T11:00:26+00:00",
    "runId": "20261203T110023Z",
    "dataVersion": "07045aa67e0b",
