@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261204T110023Z",
+   "at": "2026-12-04T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "4e650bf5ace7",
+   "previousVersion": "07045aa67e0b",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1078 | fichas: 448 | sin ficha: 62 | actualizado: 30/11/2026\ncambios (6):\n  + suzuki-swift_hybrid_1_2_gl_cvt — U$S 18.990\n  + suzuki-swift_hybrid_1_2_gl_m_t — U$S 16.990\n  - peugeot-landtrek_2_2_bluehdi_action_4x4_bva6\n  - peugeot-landtrek_2_2_bluehdi_active_4x2_bvm6\n  - peugeot-landtrek_2_2_bluehdi_active_4x4_bva6\n  - peugeot-landtrek_2_2_bluehdi_active_4x4_bvm6",
+   "commit": "401bbb065186144049eef546e78da683f41eab14",
+   "durationMs": 9065
+  },
+  {
    "id": "20261203T110023Z",
    "at": "2026-12-03T11:00:23+00:00",
    "event": "schedule",
