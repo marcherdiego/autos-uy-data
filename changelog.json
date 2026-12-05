@@ -1,6 +1,152 @@
 {
  "entries": [
   {
+   "at": "2026-12-05T11:00:27+00:00",
+   "runId": "20261205T110023Z",
+   "dataVersion": "d49107a5eb1f",
+   "previousVersion": "4e650bf5ace7",
+   "sourceUpdatedAt": "30/11/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1077,
+    "models": 446,
+    "withoutModel": 67
+   },
+   "added": [
+    {
+     "id": "dfsk-e5_plus_1_5_intelligent",
+     "brand": "DFSK",
+     "name": "E5 Plus 1.5 Intelligent",
+     "priceUsd": 38950
+    },
+    {
+     "id": "dfsk-e5_plus_1_5_standard",
+     "brand": "DFSK",
+     "name": "E5 Plus 1.5 Standard",
+     "priceUsd": 36450
+    },
+    {
+     "id": "gwm-haval_jolion_max_ev_high_58_3_kwh",
+     "brand": "GWM",
+     "name": "Haval Jolion Max EV High (58,3 kWh)",
+     "priceUsd": 29990
+    },
+    {
+     "id": "gwm-haval_jolion_max_ev_middle_58_3_kwh",
+     "brand": "GWM",
+     "name": "Haval Jolion Max EV Middle (58,3 kWh)",
+     "priceUsd": 27990
+    },
+    {
+     "id": "nissan-frontier_phev_le_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier PHEV LE 4WD 4DHT",
+     "priceUsd": 64990
+    },
+    {
+     "id": "nissan-frontier_phev_pro_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier PHEV Pro 4WD 4DHT",
+     "priceUsd": 69990
+    },
+    {
+     "id": "suzuki-vitara_across_hybrid_1_5_dualjet_shvs_glx_a_t",
+     "brand": "Suzuki",
+     "name": "Vitara Across Hybrid 1.5 Dualjet SHVS GLX A/T",
+     "priceUsd": 29990
+    }
+   ],
+   "removed": [
+    {
+     "id": "dfsk-e5_de_i_1_5_m1_dht300",
+     "brand": "DFSK",
+     "name": "E5 DE-i 1.5 M1 DHT300",
+     "priceUsd": 38990
+    },
+    {
+     "id": "dfsk-e5_de_i_1_5_m2_dht300",
+     "brand": "DFSK",
+     "name": "E5 DE-i 1.5 M2 DHT300",
+     "priceUsd": 44950
+    },
+    {
+     "id": "nissan-frontier_pro_phev_le_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier Pro PHEV LE 4WD 4DHT",
+     "priceUsd": 64990
+    },
+    {
+     "id": "nissan-frontier_pro_phev_pro_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier Pro PHEV Pro 4WD 4DHT",
+     "priceUsd": 69990
+    },
+    {
+     "id": "suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_gl_a_t",
+     "brand": "Suzuki",
+     "name": "Grand Vitara Hybrid 1.5 Dualjet SHVS GL A/T",
+     "priceUsd": 32990
+    },
+    {
+     "id": "suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_gl_m_t",
+     "brand": "Suzuki",
+     "name": "Grand Vitara Hybrid 1.5 Dualjet SHVS GL M/T",
+     "priceUsd": 29990
+    },
+    {
+     "id": "suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_glx_a_t",
+     "brand": "Suzuki",
+     "name": "Grand Vitara Hybrid 1.5 Dualjet SHVS GLX A/T",
+     "priceUsd": 36990
+    },
+    {
+     "id": "suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_glx_a_t_allgrip",
+     "brand": "Suzuki",
+     "name": "Grand Vitara Hybrid 1.5 Dualjet SHVS GLX A/T ALLGRIP",
+     "priceUsd": 39990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "changan-lumin_ev_17_65_kwh",
+     "brand": "Changan",
+     "name": "Lumin EV (17,65 kWh)",
+     "priceUsd": 11990,
+     "from": 12990
+    },
+    {
+     "id": "gwm-haval_jolion_deluxe_1_5_gdit_7dct",
+     "brand": "GWM",
+     "name": "Haval Jolion Deluxe 1.5 GDIT 7DCT",
+     "priceUsd": 21990,
+     "from": 26990
+    },
+    {
+     "id": "gwm-haval_jolion_elite_1_5_gdit_m_t",
+     "brand": "GWM",
+     "name": "Haval Jolion Elite 1.5 GDIT M/T",
+     "priceUsd": 19990,
+     "from": 24990
+    },
+    {
+     "id": "mg-mg3_hybrid_1_5_e_at",
+     "brand": "MG",
+     "name": "MG3 Hybrid+ 1.5 E-AT",
+     "priceUsd": 23990,
+     "from": 24990
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": [
+    "dfsk__e5",
+    "suzuki__grand_vitara"
+   ]
+  },
+  {
    "at": "2026-12-04T11:00:27+00:00",
    "runId": "20261204T110023Z",
    "dataVersion": "4e650bf5ace7",
