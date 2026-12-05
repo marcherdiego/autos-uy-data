@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261205T110023Z",
+   "at": "2026-12-05T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "d49107a5eb1f",
+   "previousVersion": "4e650bf5ace7",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1077 | fichas: 446 | sin ficha: 67 | actualizado: 30/11/2026\ncambios (19):\n  + dfsk-e5_plus_1_5_intelligent — U$S 38.950\n  + dfsk-e5_plus_1_5_standard — U$S 36.450\n  + gwm-haval_jolion_max_ev_high_58_3_kwh — U$S 29.990\n  + gwm-haval_jolion_max_ev_middle_58_3_kwh — U$S 27.990\n  + nissan-frontier_phev_le_4wd_4dht — U$S 64.990\n  + nissan-frontier_phev_pro_4wd_4dht — U$S 69.990\n  + suzuki-vitara_across_hybrid_1_5_dualjet_shvs_glx_a_t — U$S 29.990\n  - dfsk-e5_de_i_1_5_m1_dht300\n  - dfsk-e5_de_i_1_5_m2_dht300\n  - nissan-frontier_pro_phev_le_4wd_4dht\n  - nissan-frontier_pro_phev_pro_4wd_4dht\n  - suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_gl_a_t\n  - suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_gl_m_t\n  - suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_glx_a_t\n  - suzuki-grand_vitara_hybrid_1_5_dualjet_shvs_glx_a_t_allgrip\n  ~ changan-lumin_ev_17_65_kwh — 12990 -> 11990\n  ~ gwm-haval_jolion_deluxe_1_5_gdit_7dct — 26990 -> 21990\n  ~ gwm-haval_jolion_elite_1_5_gdit_m_t — 24990 -> 19990\n  ~ mg-mg3_hybrid_1_5_e_at — 24990 -> 23990",
+   "commit": "1ea390b6e8ebe7eb51a7fa26615f671ea2bf37bb",
+   "durationMs": 9326
+  },
+  {
    "id": "20261204T110023Z",
    "at": "2026-12-04T11:00:23+00:00",
    "event": "schedule",
