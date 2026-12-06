@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261206T110023Z",
+   "at": "2026-12-06T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": false,
+   "dataVersion": "d49107a5eb1f",
+   "previousVersion": "d49107a5eb1f",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1077 | fichas: 446 | sin ficha: 67 | actualizado: 30/11/2026\nsin cambios respecto del catálogo anterior",
+   "commit": null,
+   "durationMs": 3952
+  },
+  {
    "id": "20261205T110023Z",
    "at": "2026-12-05T11:00:23+00:00",
    "event": "schedule",
