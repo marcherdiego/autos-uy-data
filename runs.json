@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261207T110023Z",
+   "at": "2026-12-07T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "e753ff64556d",
+   "previousVersion": "d49107a5eb1f",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1077 | fichas: 446 | sin ficha: 67 | actualizado: 30/11/2026\ncambios (1):\n  ~ jmev-jmev_2_15_86_kwh — 13990 -> 12990",
+   "commit": "156cf0ef8e678948ec0d3a78e82bdb066d7f34c0",
+   "durationMs": 15068
+  },
+  {
    "id": "20261206T110023Z",
    "at": "2026-12-06T11:00:23+00:00",
    "event": "schedule",
