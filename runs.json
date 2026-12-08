@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261208T110023Z",
+   "at": "2026-12-08T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "196454839249",
+   "previousVersion": "e753ff64556d",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1078 | fichas: 446 | sin ficha: 68 | actualizado: 30/11/2026\nrenombradas, enlazadas a su ficha (1):\n  jetour-t2_phev_1_5td_3_dht_4wd → jetour__t2\ncambios (9):\n  + jetour-f700_phev_2_0td_2_dht_awd — U$S 74.990\n  + jetour-t2_phev_1_5td_3_dht_4wd — U$S 52.990\n  + nissan-frontier_pro_phev_le_4wd_4dht — U$S 64.990\n  + nissan-frontier_pro_phev_platinum_4wd_4dht — U$S 69.990\n  - jetour-t2_phev_1_5td_3_dht\n  - nissan-frontier_phev_le_4wd_4dht\n  - nissan-frontier_phev_pro_4wd_4dht\n  ~ changan-cs55_plus_phev_1_5_luxury_e_cvt — 29990 -> 28990\n  ~ mini-cooper_cabrio_s_classic_2_0_t_dkg_steptronic — 76990 -> 77990",
+   "commit": "c2279ec9bbc4551ee3fc1bb0197d022d02f64d8a",
+   "durationMs": 10177
+  },
+  {
    "id": "20261207T110023Z",
    "at": "2026-12-07T11:00:23+00:00",
    "event": "schedule",
