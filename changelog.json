@@ -1,6 +1,87 @@
 {
  "entries": [
   {
+   "at": "2026-12-08T11:00:27+00:00",
+   "runId": "20261208T110023Z",
+   "dataVersion": "196454839249",
+   "previousVersion": "e753ff64556d",
+   "sourceUpdatedAt": "30/11/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1078,
+    "models": 446,
+    "withoutModel": 68
+   },
+   "added": [
+    {
+     "id": "jetour-f700_phev_2_0td_2_dht_awd",
+     "brand": "Jetour",
+     "name": "F700 PHEV 2.0TD 2-DHT AWD",
+     "priceUsd": 74990
+    },
+    {
+     "id": "jetour-t2_phev_1_5td_3_dht_4wd",
+     "brand": "Jetour",
+     "name": "T2 PHEV 1.5TD 3-DHT 4WD",
+     "priceUsd": 52990
+    },
+    {
+     "id": "nissan-frontier_pro_phev_le_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier Pro PHEV LE 4WD 4DHT",
+     "priceUsd": 64990
+    },
+    {
+     "id": "nissan-frontier_pro_phev_platinum_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier Pro PHEV Platinum 4WD 4DHT",
+     "priceUsd": 69990
+    }
+   ],
+   "removed": [
+    {
+     "id": "jetour-t2_phev_1_5td_3_dht",
+     "brand": "Jetour",
+     "name": "T2 PHEV 1.5TD 3-DHT",
+     "priceUsd": 49990
+    },
+    {
+     "id": "nissan-frontier_phev_le_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier PHEV LE 4WD 4DHT",
+     "priceUsd": 64990
+    },
+    {
+     "id": "nissan-frontier_phev_pro_4wd_4dht",
+     "brand": "Nissan",
+     "name": "Frontier PHEV Pro 4WD 4DHT",
+     "priceUsd": 69990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "changan-cs55_plus_phev_1_5_luxury_e_cvt",
+     "brand": "Changan",
+     "name": "CS55 Plus PHEV 1.5 Luxury E-CVT",
+     "priceUsd": 28990,
+     "from": 29990
+    },
+    {
+     "id": "mini-cooper_cabrio_s_classic_2_0_t_dkg_steptronic",
+     "brand": "MINI",
+     "name": "Cooper Cabrio S Classic 2.0 T DKG Steptronic",
+     "priceUsd": 77990,
+     "from": 76990
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-07T11:00:32+00:00",
    "runId": "20261207T110023Z",
    "dataVersion": "e753ff64556d",
