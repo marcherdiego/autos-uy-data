@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261212T110023Z",
+   "at": "2026-12-12T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "cff5200182d6",
+   "previousVersion": "196454839249",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1070 | fichas: 445 | sin ficha: 68 | actualizado: 11/12/2026\nrenombradas, enlazadas a su ficha (5):\n  toyota-hilux_2_8_d_4d_dx_4x2 → toyota__hilux\n  toyota-hilux_2_8_d_4d_dx_4x4 → toyota__hilux\n  toyota-hilux_2_8_d_4d_sr_4x2 → toyota__hilux\n  toyota-hilux_2_8_d_4d_sr_4x4_a_t → toyota__hilux\n  toyota-hilux_2_8_d_4d_srv_4x2_a_t → toyota__hilux\ncambios (20):\n  + toyota-hilux_2_8_d_4d_dx_4x2 — U$S 54.990\n  + toyota-hilux_2_8_d_4d_dx_4x4 — U$S 60.990\n  + toyota-hilux_2_8_d_4d_sr_4x2 — U$S 61.990\n  + toyota-hilux_2_8_d_4d_sr_4x4_a_t — U$S 67.990\n  + toyota-hilux_2_8_d_4d_srv_4x2_a_t — U$S 71.990\n  - toyota-hilux_2_4_d_4d_dx_4x2\n  - toyota-hilux_2_4_d_4d_dx_4x4\n  - toyota-hilux_2_4_d_4d_sr_4x2\n  - toyota-hilux_2_4_d_4d_sr_4x4\n  - toyota-hilux_2_4_d_4d_sr_4x4_a_t\n  - toyota-hilux_2_7_vvt_i_sr_4x2\n  - toyota-hilux_2_7_vvt_i_srv_4x2\n  - toyota-hilux_2_7_vvt_i_srv_4x4\n  - toyota-hilux_2_8_d_4d_gr_sport_4x4_a_t_tss\n  - toyota-hilux_2_8_d_4d_srv_4x2\n  - toyota-hilux_2_8_d_4d_srv_4x4_m_t\n  - toyota-hilux_2_8_d_4d_srx_4x4_a_t_tss\n  - toyota-hilux_cabina_simple_2_4_d_4d_dx_4x4\n  ~ toyota-hilux_2_8_d_4d_srv_4x4_a_t — 71490 -> 76990\n  ~ toyota-hilux_2_8_d_4d_srv_plus_4x4_a_t — 76490 -> 79990",
+   "commit": "1c8308dc736b326511e5da775d834fcc23ada385",
+   "durationMs": 8853
+  },
+  {
    "id": "20261211T110023Z",
    "at": "2026-12-11T11:00:23+00:00",
    "event": "schedule",
