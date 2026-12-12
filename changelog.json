@@ -1,6 +1,155 @@
 {
  "entries": [
   {
+   "at": "2026-12-12T11:00:26+00:00",
+   "runId": "20261212T110023Z",
+   "dataVersion": "cff5200182d6",
+   "previousVersion": "196454839249",
+   "sourceUpdatedAt": "11/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1070,
+    "models": 445,
+    "withoutModel": 68
+   },
+   "added": [
+    {
+     "id": "toyota-hilux_2_8_d_4d_dx_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D DX 4x2",
+     "priceUsd": 54990
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_dx_4x4",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D DX 4x4",
+     "priceUsd": 60990
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_sr_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SR 4x2",
+     "priceUsd": 61990
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_sr_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SR 4x4 A/T",
+     "priceUsd": 67990
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_srv_4x2_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRV 4x2 A/T",
+     "priceUsd": 71990
+    }
+   ],
+   "removed": [
+    {
+     "id": "toyota-hilux_2_4_d_4d_dx_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.4 D-4D DX 4x2",
+     "priceUsd": 52490
+    },
+    {
+     "id": "toyota-hilux_2_4_d_4d_dx_4x4",
+     "brand": "Toyota",
+     "name": "Hilux 2.4 D-4D DX 4x4",
+     "priceUsd": 58990
+    },
+    {
+     "id": "toyota-hilux_2_4_d_4d_sr_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.4 D-4D SR 4x2",
+     "priceUsd": 57490
+    },
+    {
+     "id": "toyota-hilux_2_4_d_4d_sr_4x4",
+     "brand": "Toyota",
+     "name": "Hilux 2.4 D-4D SR 4x4",
+     "priceUsd": 62990
+    },
+    {
+     "id": "toyota-hilux_2_4_d_4d_sr_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.4 D-4D SR 4x4 A/T",
+     "priceUsd": 65990
+    },
+    {
+     "id": "toyota-hilux_2_7_vvt_i_sr_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.7 VVT-i SR 4x2",
+     "priceUsd": 37990
+    },
+    {
+     "id": "toyota-hilux_2_7_vvt_i_srv_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.7 VVT-i SRV 4x2",
+     "priceUsd": 41990
+    },
+    {
+     "id": "toyota-hilux_2_7_vvt_i_srv_4x4",
+     "brand": "Toyota",
+     "name": "Hilux 2.7 VVT-i SRV 4x4",
+     "priceUsd": 46990
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_gr_sport_4x4_a_t_tss",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D GR Sport 4x4 A/T TSS",
+     "priceUsd": 85990
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_srv_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRV 4x2",
+     "priceUsd": 61490
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_srv_4x4_m_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRV 4x4 M/T",
+     "priceUsd": 68490
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_srx_4x4_a_t_tss",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRX 4x4 A/T TSS",
+     "priceUsd": 82990
+    },
+    {
+     "id": "toyota-hilux_cabina_simple_2_4_d_4d_dx_4x4",
+     "brand": "Toyota",
+     "name": "Hilux Cabina Simple 2.4 D-4D DX 4x4",
+     "priceUsd": 56990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "toyota-hilux_2_8_d_4d_srv_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRV 4x4 A/T",
+     "priceUsd": 76990,
+     "from": 71490
+    },
+    {
+     "id": "toyota-hilux_2_8_d_4d_srv_plus_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRV Plus 4x4 A/T",
+     "priceUsd": 79990,
+     "from": 76490
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": [
+    "toyota__hilux__nafta"
+   ]
+  },
+  {
    "at": "2026-12-08T11:00:27+00:00",
    "runId": "20261208T110023Z",
    "dataVersion": "196454839249",
