@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "at": "2026-12-13T11:00:27+00:00",
+   "runId": "20261213T110023Z",
+   "dataVersion": "7f449e443680",
+   "previousVersion": "cff5200182d6",
+   "sourceUpdatedAt": "12/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1072,
+    "models": 445,
+    "withoutModel": 70
+   },
+   "added": [
+    {
+     "id": "toyota-hilux_2_7_vvt_i_sr_4x2",
+     "brand": "Toyota",
+     "name": "Hilux 2.7 VVT-i SR 4x2",
+     "priceUsd": 41990
+    },
+    {
+     "id": "toyota-hilux_2_7_vvt_i_srv_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.7 VVT-i SRV 4x4 A/T",
+     "priceUsd": 49990
+    }
+   ],
+   "removed": [],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-12T11:00:26+00:00",
    "runId": "20261212T110023Z",
    "dataVersion": "cff5200182d6",
