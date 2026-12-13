@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261213T110023Z",
+   "at": "2026-12-13T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "7f449e443680",
+   "previousVersion": "cff5200182d6",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1072 | fichas: 445 | sin ficha: 70 | actualizado: 12/12/2026\ncambios (2):\n  + toyota-hilux_2_7_vvt_i_sr_4x2 — U$S 41.990\n  + toyota-hilux_2_7_vvt_i_srv_4x4_a_t — U$S 49.990",
+   "commit": "4dd2bd2491bde1c59f1b78d13c511e18bddcb86f",
+   "durationMs": 9681
+  },
+  {
    "id": "20261212T110023Z",
    "at": "2026-12-12T11:00:23+00:00",
    "event": "schedule",
