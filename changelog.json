@@ -1,6 +1,36 @@
 {
  "entries": [
   {
+   "at": "2026-12-14T11:00:26+00:00",
+   "runId": "20261214T110023Z",
+   "dataVersion": "8f41a6fc99d8",
+   "previousVersion": "7f449e443680",
+   "sourceUpdatedAt": "12/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1072,
+    "models": 445,
+    "withoutModel": 70
+   },
+   "added": [],
+   "removed": [],
+   "repriced": [
+    {
+     "id": "jac-ytterby_41_kwh",
+     "brand": "JAC",
+     "name": "Ytterby (41 kWh)",
+     "priceUsd": 21990,
+     "from": 22490
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-13T11:00:27+00:00",
    "runId": "20261213T110023Z",
    "dataVersion": "7f449e443680",
