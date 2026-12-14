@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261214T110023Z",
+   "at": "2026-12-14T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "8f41a6fc99d8",
+   "previousVersion": "7f449e443680",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1072 | fichas: 445 | sin ficha: 70 | actualizado: 12/12/2026\ncambios (1):\n  ~ jac-ytterby_41_kwh — 22490 -> 21990",
+   "commit": "a48ed85f24a2333d9c2a0acfe7dbd651c874bf26",
+   "durationMs": 9272
+  },
+  {
    "id": "20261213T110023Z",
    "at": "2026-12-13T11:00:23+00:00",
    "event": "schedule",
