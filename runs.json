@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261216T110023Z",
+   "at": "2026-12-16T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "bca5ffa0d1ee",
+   "previousVersion": "8f41a6fc99d8",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1070 | fichas: 445 | sin ficha: 70 | actualizado: 15/12/2026\nrenombradas, enlazadas a su ficha (3):\n  audi-q6_e_tron_advanced_83_kwh → audi__q6_e-tron\n  audi-q6_e_tron_quattro_100_kwh → audi__q6_e-tron\n  audi-q6_sportback_e_tron_quattro_100_kwh → audi__q6_sportback_e-tron\ncambios (14):\n  + audi-q6_e_tron_advanced_83_kwh — U$S 69.900\n  + audi-q6_e_tron_quattro_100_kwh — U$S 94.900\n  + audi-q6_sportback_e_tron_quattro_100_kwh — U$S 99.900\n  + bmw-m4_competition_cabrio_m_xdrive_3_0_t_m_steptronic_drivelogic — U$S 256.990\n  + bmw-m4_competition_coupe_m_xdrive_3_0_t_m_steptronic_drivelogic — U$S 246.990\n  - audi-q6_e_tron_83_kwh\n  - audi-q6_e_tron_performance_100_kwh\n  - audi-q6_e_tron_quattro_s_line_100_kwh\n  - audi-q6_sportback_e_tron_83_kwh\n  - audi-q6_sportback_e_tron_quattro_s_line_100_kwh\n  - bmw-m3_competition_cabrio_m_xdrive_3_0_t_m_steptronic_drivelogic\n  - bmw-m3_competition_coupe_m_xdrive_3_0_t_m_steptronic_drivelogic\n  ~ audi-q6_sportback_e_tron_performance_100_kwh — 99500 -> 84900\n  ~ jac-ytterby_41_kwh — 21990 -> 22490",
+   "commit": "c472eb650e246dff94e0ce4b4b47f43ac67353ad",
+   "durationMs": 16511
+  },
+  {
    "id": "20261215T110023Z",
    "at": "2026-12-15T11:00:23+00:00",
    "event": "schedule",
