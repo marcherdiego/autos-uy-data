@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261217T110023Z",
+   "at": "2026-12-17T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "36cd2ae49a9b",
+   "previousVersion": "bca5ffa0d1ee",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1070 | fichas: 445 | sin ficha: 71 | actualizado: 16/12/2026\nrenombradas, enlazadas a su ficha (1):\n  volvo-ex30_core_single_engine_extended_range_e60_rwd_69_kwh → volvo__ex30\ncambios (4):\n  + mini-aceman_se_classic_54_2_kwh — U$S 47.990\n  + volvo-ex30_core_single_engine_extended_range_e60_rwd_69_kwh — U$S 39.900\n  - volvo-ex30_core_single_engine_e40_rwd_51_kwh\n  - volvo-ex30_plus_single_engine_extended_range_e60_rwd_69_kwh",
+   "commit": "a6dfad464254a87d5bfc2dd1078d6e242da0474d",
+   "durationMs": 9399
+  },
+  {
    "id": "20261216T110023Z",
    "at": "2026-12-16T11:00:23+00:00",
    "event": "schedule",
