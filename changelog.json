@@ -1,6 +1,54 @@
 {
  "entries": [
   {
+   "at": "2026-12-17T11:00:26+00:00",
+   "runId": "20261217T110023Z",
+   "dataVersion": "36cd2ae49a9b",
+   "previousVersion": "bca5ffa0d1ee",
+   "sourceUpdatedAt": "16/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1070,
+    "models": 445,
+    "withoutModel": 71
+   },
+   "added": [
+    {
+     "id": "mini-aceman_se_classic_54_2_kwh",
+     "brand": "MINI",
+     "name": "Aceman SE Classic (54,2 kWh)",
+     "priceUsd": 47990
+    },
+    {
+     "id": "volvo-ex30_core_single_engine_extended_range_e60_rwd_69_kwh",
+     "brand": "Volvo",
+     "name": "EX30 Core Single Engine Extended Range (E60) RWD (69 kWh)",
+     "priceUsd": 39900
+    }
+   ],
+   "removed": [
+    {
+     "id": "volvo-ex30_core_single_engine_e40_rwd_51_kwh",
+     "brand": "Volvo",
+     "name": "EX30 Core Single Engine (E40) RWD (51 kWh)",
+     "priceUsd": 39900
+    },
+    {
+     "id": "volvo-ex30_plus_single_engine_extended_range_e60_rwd_69_kwh",
+     "brand": "Volvo",
+     "name": "EX30 Plus Single Engine Extended Range (E60) RWD (69 kWh)",
+     "priceUsd": 49900
+    }
+   ],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-16T11:00:33+00:00",
    "runId": "20261216T110023Z",
    "dataVersion": "bca5ffa0d1ee",
