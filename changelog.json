@@ -1,6 +1,42 @@
 {
  "entries": [
   {
+   "at": "2026-12-18T11:00:26+00:00",
+   "runId": "20261218T110023Z",
+   "dataVersion": "097726715d1e",
+   "previousVersion": "36cd2ae49a9b",
+   "sourceUpdatedAt": "16/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1070,
+    "models": 445,
+    "withoutModel": 71
+   },
+   "added": [
+    {
+     "id": "toyota-hilux_2_8_d_4d_srx_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRX 4x4 A/T",
+     "priceUsd": 79990
+    }
+   ],
+   "removed": [
+    {
+     "id": "toyota-hilux_2_8_d_4d_srv_plus_4x4_a_t",
+     "brand": "Toyota",
+     "name": "Hilux 2.8 D-4D SRV Plus 4x4 A/T",
+     "priceUsd": 79990
+    }
+   ],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-17T11:00:26+00:00",
    "runId": "20261217T110023Z",
    "dataVersion": "36cd2ae49a9b",
