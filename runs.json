@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261218T110023Z",
+   "at": "2026-12-18T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "097726715d1e",
+   "previousVersion": "36cd2ae49a9b",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1070 | fichas: 445 | sin ficha: 71 | actualizado: 16/12/2026\nrenombradas, enlazadas a su ficha (1):\n  toyota-hilux_2_8_d_4d_srx_4x4_a_t → toyota__hilux\ncambios (2):\n  + toyota-hilux_2_8_d_4d_srx_4x4_a_t — U$S 79.990\n  - toyota-hilux_2_8_d_4d_srv_plus_4x4_a_t",
+   "commit": "97f6af9344f940d795612baf91cfc6e551efbbc5",
+   "durationMs": 9444
+  },
+  {
    "id": "20261217T110023Z",
    "at": "2026-12-17T11:00:23+00:00",
    "event": "schedule",
@@ -1046,18 +1058,6 @@
    "summary": "marcas: 74 | importadores: 75 | versiones: 1079 | fichas: 386 | sin ficha: 26 | actualizado: 24/09/2026\ncambios (1):\n  ~ gac_motor-hyptec_ht_rwd_72_7_kwh — 45990 -> 39990",
    "commit": "2779ce5b1fa44879ca711a90f705fa5bcabb18d1",
    "durationMs": 6038
-  },
-  {
-   "id": "20260924T145730Z",
-   "at": "2026-09-24T14:57:30+00:00",
-   "event": "manual",
-   "conclusion": "success",
-   "changed": true,
-   "dataVersion": "9777b4d9dc69",
-   "previousVersion": "d65b758aeaaa",
-   "summary": "marcas: 74 | importadores: 75 | versiones: 1079 | fichas: 384 | sin ficha: 42 | actualizado: 24/09/2026\ncambios (9):\n  + renault-kwid_bitono_1_0_sce — U$S 15.600\n  + renault-kwid_evolution_1_0_sce — U$S 14.500\n  + renault-kwid_outsider_1_0_sce — U$S 15.900\n  + renault-kwid_techno_1_0_sce — U$S 15.200\n  - renault-kwid_bitono_1_0\n  - renault-kwid_intens_1_0\n  - renault-kwid_outsider_1_0\n  - renault-kwid_zen_1_0\n  ~ citroen-ami_electric_tonic_5_4_kwh — 12990 -> 6990",
-   "commit": "8b5ed5bbe27c76e3282e7877d79932f545447d59",
-   "durationMs": 4943
   }
  ]
 }
