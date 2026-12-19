@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "at": "2026-12-19T11:00:27+00:00",
+   "runId": "20261219T110023Z",
+   "dataVersion": "e32f5f64b552",
+   "previousVersion": "097726715d1e",
+   "sourceUpdatedAt": "18/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1071,
+    "models": 445,
+    "withoutModel": 72
+   },
+   "added": [
+    {
+     "id": "jmev-jmev_3_easy_plus_30_24_kwh",
+     "brand": "JMEV",
+     "name": "JMEV 3 Easy Plus (30,24 kWh)",
+     "priceUsd": 18990
+    }
+   ],
+   "removed": [],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-18T11:00:26+00:00",
    "runId": "20261218T110023Z",
    "dataVersion": "097726715d1e",
