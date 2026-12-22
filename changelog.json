@@ -1,6 +1,43 @@
 {
  "entries": [
   {
+   "at": "2026-12-22T11:00:33+00:00",
+   "runId": "20261222T110023Z",
+   "dataVersion": "6e43e25c8d1f",
+   "previousVersion": "e32f5f64b552",
+   "sourceUpdatedAt": "21/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1072,
+    "models": 445,
+    "withoutModel": 73
+   },
+   "added": [
+    {
+     "id": "lynk_and_co-06_phev_halo_1_5_3dht",
+     "brand": "Lynk & Co",
+     "name": "06 PHEV Halo 1.5 3DHT",
+     "priceUsd": 36990
+    }
+   ],
+   "removed": [],
+   "repriced": [
+    {
+     "id": "arcfox-t1_full_42_4_kwh",
+     "brand": "Arcfox",
+     "name": "T1 Full (42,4 kWh)",
+     "priceUsd": 23990,
+     "from": 22990
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-19T11:00:27+00:00",
    "runId": "20261219T110023Z",
    "dataVersion": "e32f5f64b552",
