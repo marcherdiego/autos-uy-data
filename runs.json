@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261222T110023Z",
+   "at": "2026-12-22T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "6e43e25c8d1f",
+   "previousVersion": "e32f5f64b552",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1072 | fichas: 445 | sin ficha: 73 | actualizado: 21/12/2026\ncambios (2):\n  + lynk_and_co-06_phev_halo_1_5_3dht — U$S 36.990\n  ~ arcfox-t1_full_42_4_kwh — 22990 -> 23990",
+   "commit": "ce41d236dbb7790338c0b02dc58b7381c063dbb4",
+   "durationMs": 17075
+  },
+  {
    "id": "20261221T110023Z",
    "at": "2026-12-21T11:00:23+00:00",
    "event": "schedule",
@@ -1050,14 +1062,6 @@
    "summary": "marcas: 74 | importadores: 75 | versiones: 1079 | fichas: 399 | sin ficha: 0 | actualizado: 24/09/2026\nsin cambios respecto del catálogo anterior",
    "commit": null,
    "durationMs": 1580
-  },
-  {
-   "id": "20260926T110023Z",
-   "at": "2026-09-26T11:00:23+00:00",
-   "event": "schedule",
-   "conclusion": "failure",
-   "error": "HTTP Error 429: Too Many Requests",
-   "durationMs": 520
   }
  ]
 }
