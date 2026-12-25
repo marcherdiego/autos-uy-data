@@ -1,6 +1,70 @@
 {
  "entries": [
   {
+   "at": "2026-12-25T11:00:27+00:00",
+   "runId": "20261225T110023Z",
+   "dataVersion": "6ac2a1103bde",
+   "previousVersion": "c26342ad6611",
+   "sourceUpdatedAt": "21/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1073,
+    "models": 444,
+    "withoutModel": 74
+   },
+   "added": [
+    {
+     "id": "byd-yuan_pro_max_64_87_kwh",
+     "brand": "BYD",
+     "name": "Yuan Pro Max (64,87 kWh)",
+     "priceUsd": 29990
+    },
+    {
+     "id": "byd-yuan_pro_x_64_87_kwh",
+     "brand": "BYD",
+     "name": "Yuan Pro X (64,87 kWh)",
+     "priceUsd": 27990
+    },
+    {
+     "id": "forthing-friday_ev_65_8_kwh",
+     "brand": "Forthing",
+     "name": "Friday EV (65,8 kWh)",
+     "priceUsd": 27990
+    }
+   ],
+   "removed": [
+    {
+     "id": "byd-yuan_pro_gsi_plus_45_12_kwh",
+     "brand": "BYD",
+     "name": "Yuan Pro GSi Plus (45,12 kWh)",
+     "priceUsd": 29990
+    },
+    {
+     "id": "forthing-t5_friday_luxury_49_27_kwh",
+     "brand": "Forthing",
+     "name": "T5 Friday Luxury (49,27 kWh)",
+     "priceUsd": 27990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "byd-yuan_pro_gs_45_12_kwh",
+     "brand": "BYD",
+     "name": "Yuan Pro GS (45,12 kWh)",
+     "priceUsd": 25990,
+     "from": 27990
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": [
+    "forthing__t5_friday"
+   ]
+  },
+  {
    "at": "2026-12-23T11:00:26+00:00",
    "runId": "20261223T110023Z",
    "dataVersion": "c26342ad6611",
