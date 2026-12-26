@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261226T110023Z",
+   "at": "2026-12-26T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "93f9d416cebd",
+   "previousVersion": "6ac2a1103bde",
+   "summary": "marcas: 78 | importadores: 79 | versiones: 1073 | fichas: 444 | sin ficha: 74 | actualizado: 21/12/2026\nrenombradas, enlazadas a su ficha (2):\n  arcfox-t1_full_42_3_kwh → arcfox__t1\n  arcfox-t1_extra_full_42_3_kwh → arcfox__t1\ncambios (4):\n  + arcfox-t1_extra_full_42_3_kwh — U$S 25.650\n  + arcfox-t1_full_42_3_kwh — U$S 23.990\n  - arcfox-t1_extra_full_42_4_kwh\n  - arcfox-t1_full_42_4_kwh",
+   "commit": "ae23d121106257cbf660691f2abe6c107ea0b5b0",
+   "durationMs": 10005
+  },
+  {
    "id": "20261225T110023Z",
    "at": "2026-12-25T11:00:23+00:00",
    "event": "schedule",
@@ -1050,18 +1062,6 @@
    "summary": "marcas: 74 | importadores: 75 | versiones: 1070 | fichas: 472 | sin ficha: 4 | actualizado: 29/09/2026\ncambios (2):\n  ~ dongfeng-nammi_330_31_4_kwh — 17990 -> 18990\n  ~ dongfeng-nammi_330_eu_31_4_kwh — 19990 -> 20990",
    "commit": "7388c79bb5724545051c112fdacbb12cbeb0ec6c",
    "durationMs": 5627
-  },
-  {
-   "id": "20260930T110023Z",
-   "at": "2026-09-30T11:00:23+00:00",
-   "event": "schedule",
-   "conclusion": "success",
-   "changed": true,
-   "dataVersion": "ae1f441c48d0",
-   "previousVersion": "75737f034366",
-   "summary": "marcas: 74 | importadores: 75 | versiones: 1070 | fichas: 472 | sin ficha: 4 | actualizado: 29/09/2026\ncambios (6):\n  + baic-x55e_1_5_comfort — U$S 27.990\n  + baic-x55e_1_5_luxury — U$S 29.990\n  - baic-x55_rehev_1_5t_comfort\n  - baic-x55_rehev_1_5t_luxury\n  ~ lynk_and_co-02_halo_ev_66_kwh — 39990 -> 36990\n  ~ lynk_and_co-02_pro_ev_66_kwh — 36990 -> 33990",
-   "commit": "0618ad3d4a59e58a866938257ab96c85204c231b",
-   "durationMs": 5251
   }
  ]
 }
