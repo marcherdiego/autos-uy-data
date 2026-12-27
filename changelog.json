@@ -1,6 +1,28 @@
 {
  "entries": [
   {
+   "at": "2026-12-27T11:00:27+00:00",
+   "runId": "20261227T110023Z",
+   "dataVersion": "c1483393c333",
+   "previousVersion": "93f9d416cebd",
+   "sourceUpdatedAt": "28/12/2026",
+   "totals": {
+    "brands": 78,
+    "importers": 79,
+    "cars": 1073,
+    "models": 444,
+    "withoutModel": 74
+   },
+   "added": [],
+   "removed": [],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-26T11:00:26+00:00",
    "runId": "20261226T110023Z",
    "dataVersion": "93f9d416cebd",
