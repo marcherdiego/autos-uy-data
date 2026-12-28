@@ -1,6 +1,100 @@
 {
  "entries": [
   {
+   "at": "2026-12-28T11:00:27+00:00",
+   "runId": "20261228T110023Z",
+   "dataVersion": "1adc84ebe8cb",
+   "previousVersion": "c1483393c333",
+   "sourceUpdatedAt": "28/12/2026",
+   "totals": {
+    "brands": 77,
+    "importers": 78,
+    "cars": 1068,
+    "models": 440,
+    "withoutModel": 74
+   },
+   "added": [
+    {
+     "id": "jeep-compass_limited_1_3_t270_at6_fwd",
+     "brand": "Jeep",
+     "name": "Compass Limited 1.3 T270 AT6 FWD",
+     "priceUsd": 44990
+    }
+   ],
+   "removed": [
+    {
+     "id": "jeep-compass_limited_full_1_3_t270_at6_fwd",
+     "brand": "Jeep",
+     "name": "Compass Limited Full 1.3 T270 AT6 FWD",
+     "priceUsd": 44990
+    },
+    {
+     "id": "jeep-renegade_longitude_1_3_t270_at6_fwd",
+     "brand": "Jeep",
+     "name": "Renegade Longitude 1.3 T270 AT6 FWD",
+     "priceUsd": 36490
+    },
+    {
+     "id": "jetour-t1_1_5t_290t_gdi_7dct_fwd",
+     "brand": "Jetour",
+     "name": "T1 1.5T 290T GDI 7DCT FWD",
+     "priceUsd": 37990
+    },
+    {
+     "id": "jetour-t2_traveller_2_0t_390t_gdi_7dct_xwd",
+     "brand": "Jetour",
+     "name": "T2 Traveller 2.0T 390T GDI 7DCT XWD",
+     "priceUsd": 52990
+    },
+    {
+     "id": "opel-combo_cargo_1_6_d_92_l2",
+     "brand": "Opel",
+     "name": "Combo Cargo 1.6 D 92 L2",
+     "priceUsd": 33490
+    },
+    {
+     "id": "opel-e_mokka_gs_line_50_kwh",
+     "brand": "Opel",
+     "name": "e-Mokka GS Line (50 kWh)",
+     "priceUsd": 27990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "ford-bronco_sport_big_bend_1_5_ecoboost_4wd_a_t",
+     "brand": "Ford",
+     "name": "Bronco Sport Big Bend 1.5 EcoBoost 4WD A/T",
+     "priceUsd": 36990,
+     "from": 45990
+    },
+    {
+     "id": "ford-bronco_sport_wildtrak_2_0_ecoboost_4wd_a_t",
+     "brand": "Ford",
+     "name": "Bronco Sport Wildtrak 2.0 EcoBoost 4WD A/T",
+     "priceUsd": 46990,
+     "from": 59990
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [
+    "Opel"
+   ],
+   "importers": [
+    {
+     "brand": "Opel",
+     "name": "Auto Germany (Sadar)",
+     "status": "removed"
+    }
+   ],
+   "modelsRemoved": [
+    "jetour__t1__nafta",
+    "jetour__t2__nafta",
+    "opel__combo",
+    "opel__mokka"
+   ]
+  },
+  {
    "at": "2026-12-27T11:00:27+00:00",
    "runId": "20261227T110023Z",
    "dataVersion": "c1483393c333",
