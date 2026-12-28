@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261228T110023Z",
+   "at": "2026-12-28T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "1adc84ebe8cb",
+   "previousVersion": "c1483393c333",
+   "summary": "marcas: 77 | importadores: 78 | versiones: 1068 | fichas: 440 | sin ficha: 74 | actualizado: 28/12/2026\nrenombradas, enlazadas a su ficha (1):\n  jeep-compass_limited_1_3_t270_at6_fwd → jeep__compass\ncambios (9):\n  + jeep-compass_limited_1_3_t270_at6_fwd — U$S 44.990\n  - jeep-compass_limited_full_1_3_t270_at6_fwd\n  - jeep-renegade_longitude_1_3_t270_at6_fwd\n  - jetour-t1_1_5t_290t_gdi_7dct_fwd\n  - jetour-t2_traveller_2_0t_390t_gdi_7dct_xwd\n  - opel-combo_cargo_1_6_d_92_l2\n  - opel-e_mokka_gs_line_50_kwh\n  ~ ford-bronco_sport_big_bend_1_5_ecoboost_4wd_a_t — 45990 -> 36990\n  ~ ford-bronco_sport_wildtrak_2_0_ecoboost_4wd_a_t — 59990 -> 46990",
+   "commit": "6f46bbbcff4d4ce22222fe85ff55e4ee339000a2",
+   "durationMs": 9572
+  },
+  {
    "id": "20261227T110023Z",
    "at": "2026-12-27T11:00:23+00:00",
    "event": "schedule",
@@ -1050,18 +1062,6 @@
    "summary": "marcas: 74 | importadores: 75 | versiones: 1060 | fichas: 466 | sin ficha: 6 | actualizado: 02/10/2026\nrenombradas, enlazadas a su ficha (1):\n  mercedes_benz-gla_220_4matic_progressive_8g_dct → mercedes_benz__gla\ncambios (16):\n  + mercedes_benz-cla_250_con_tecnologia_eq_amg_line_85_0_kwh — U$S 84.990\n  + mercedes_benz-gla_220_4matic_progressive_8g_dct — U$S 68.990\n  + mercedes_benz-glb_250_con_tecnologia_eq_85_0_kwh — U$S 89.990\n  - byd-tang_ev530_gs_awd_108_8_kwh\n  - hyundai-kona_electric_limited_standard_range_48_4_kwh\n  - jetour-dashing_comfort_1_5_tci_dct\n  - jmc-jmev_gse_family_60_kwh\n  - jmc-jmev_gse_luxury_60_kwh\n  - mazda-cx_5_2_0_skyactiv_g_2wd_carbon_edition_core_plus_a_t\n  - mazda-cx_5_2_0_skyactiv_g_2wd_carbon_edition_high_plus_a_t\n  - mazda-cx_5_2_0_skyactiv_g_2wd_signature_a_t\n  - mazda-cx_5_2_0_skyactiv_g_2wd_urban_a_t\n  - mazda-cx_5_2_5_skyactiv_g_awd_carbon_edition_high_plus_a_t\n  - mazda-cx_5_2_5_skyactiv_g_awd_signature_plus_a_t\n  - mercedes_benz-gla_250_4matic_progressive_8g_dct\n  - nissan-pathfinder_exclusive_3_5_v6_9at_4wd",
    "commit": "74e38a56fbb39765b84185918c6f5e899898938d",
    "durationMs": 5461
-  },
-  {
-   "id": "20261002T110023Z",
-   "at": "2026-10-02T11:00:23+00:00",
-   "event": "schedule",
-   "conclusion": "success",
-   "changed": true,
-   "dataVersion": "ae6c891c34d8",
-   "previousVersion": "39eb30b03837",
-   "summary": "marcas: 74 | importadores: 75 | versiones: 1070 | fichas: 472 | sin ficha: 4 | actualizado: 02/10/2026\nsin altas, bajas ni cambios de precio, pero el contenido cambió",
-   "commit": "7b8c2555be850895fccc0469c8994579519bdd1d",
-   "durationMs": 11914
   }
  ]
 }
