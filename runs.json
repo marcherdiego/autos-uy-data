@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "id": "20261229T110023Z",
+   "at": "2026-12-29T11:00:23+00:00",
+   "event": "schedule",
+   "conclusion": "success",
+   "changed": true,
+   "dataVersion": "d3060f2fc396",
+   "previousVersion": "1adc84ebe8cb",
+   "summary": "marcas: 77 | importadores: 78 | versiones: 1068 | fichas: 440 | sin ficha: 74 | actualizado: 28/12/2026\nrenombradas, enlazadas a su ficha (1):\n  byd-yuan_pro_x_45_12_kwh → byd__yuan_pro\ncambios (8):\n  + byd-yuan_pro_x_45_12_kwh — U$S 27.990\n  - byd-yuan_pro_x_64_87_kwh\n  ~ honda-cr_v_e_hev_2_0_e_cvt_awd — 66900 -> 59990\n  ~ honda-hr_v_ex_l_1_5_cvt — 34900 -> 34400\n  ~ honda-ridgeline_rtl_3_5_v6_awd_a_t — 69198 -> 70518\n  ~ honda-wr_v_ex_1_5_cvt — 29990 -> 28990\n  ~ honda-wr_v_ex_l_1_5_cvt — 31900 -> 29900\n  ~ honda-zr_v_e_hev_touring_2_0_e_cvt_2wd — 45900 -> 46400",
+   "commit": "a5e939f0e4430ab78ee33f761e7c0d128089264c",
+   "durationMs": 26886
+  },
+  {
    "id": "20261228T110023Z",
    "at": "2026-12-28T11:00:23+00:00",
    "event": "schedule",
@@ -1050,18 +1062,6 @@
    "summary": "marcas: 74 | importadores: 75 | versiones: 1060 | fichas: 466 | sin ficha: 6 | actualizado: 05/10/2026\nsin altas, bajas ni cambios de precio, pero el contenido cambió",
    "commit": "479810f181e19ccb2adbd670525fb029cf5516a8",
    "durationMs": 4406
-  },
-  {
-   "id": "20261003T110023Z",
-   "at": "2026-10-03T11:00:23+00:00",
-   "event": "schedule",
-   "conclusion": "success",
-   "changed": true,
-   "dataVersion": "0492b09be645",
-   "previousVersion": "ae6c891c34d8",
-   "summary": "marcas: 74 | importadores: 75 | versiones: 1060 | fichas: 466 | sin ficha: 6 | actualizado: 02/10/2026\nrenombradas, enlazadas a su ficha (1):\n  mercedes_benz-gla_220_4matic_progressive_8g_dct → mercedes_benz__gla\ncambios (16):\n  + mercedes_benz-cla_250_con_tecnologia_eq_amg_line_85_0_kwh — U$S 84.990\n  + mercedes_benz-gla_220_4matic_progressive_8g_dct — U$S 68.990\n  + mercedes_benz-glb_250_con_tecnologia_eq_85_0_kwh — U$S 89.990\n  - byd-tang_ev530_gs_awd_108_8_kwh\n  - hyundai-kona_electric_limited_standard_range_48_4_kwh\n  - jetour-dashing_comfort_1_5_tci_dct\n  - jmc-jmev_gse_family_60_kwh\n  - jmc-jmev_gse_luxury_60_kwh\n  - mazda-cx_5_2_0_skyactiv_g_2wd_carbon_edition_core_plus_a_t\n  - mazda-cx_5_2_0_skyactiv_g_2wd_carbon_edition_high_plus_a_t\n  - mazda-cx_5_2_0_skyactiv_g_2wd_signature_a_t\n  - mazda-cx_5_2_0_skyactiv_g_2wd_urban_a_t\n  - mazda-cx_5_2_5_skyactiv_g_awd_carbon_edition_high_plus_a_t\n  - mazda-cx_5_2_5_skyactiv_g_awd_signature_plus_a_t\n  - mercedes_benz-gla_250_4matic_progressive_8g_dct\n  - nissan-pathfinder_exclusive_3_5_v6_9at_4wd",
-   "commit": "74e38a56fbb39765b84185918c6f5e899898938d",
-   "durationMs": 5461
   }
  ]
 }
