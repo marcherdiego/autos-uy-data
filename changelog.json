@@ -1,6 +1,85 @@
 {
  "entries": [
   {
+   "at": "2026-12-29T11:00:45+00:00",
+   "runId": "20261229T110023Z",
+   "dataVersion": "d3060f2fc396",
+   "previousVersion": "1adc84ebe8cb",
+   "sourceUpdatedAt": "28/12/2026",
+   "totals": {
+    "brands": 77,
+    "importers": 78,
+    "cars": 1068,
+    "models": 440,
+    "withoutModel": 74
+   },
+   "added": [
+    {
+     "id": "byd-yuan_pro_x_45_12_kwh",
+     "brand": "BYD",
+     "name": "Yuan Pro X (45,12 kWh)",
+     "priceUsd": 27990
+    }
+   ],
+   "removed": [
+    {
+     "id": "byd-yuan_pro_x_64_87_kwh",
+     "brand": "BYD",
+     "name": "Yuan Pro X (64,87 kWh)",
+     "priceUsd": 27990
+    }
+   ],
+   "repriced": [
+    {
+     "id": "honda-cr_v_e_hev_2_0_e_cvt_awd",
+     "brand": "Honda",
+     "name": "CR-V e:HEV 2.0 E-CVT AWD",
+     "priceUsd": 59990,
+     "from": 66900
+    },
+    {
+     "id": "honda-hr_v_ex_l_1_5_cvt",
+     "brand": "Honda",
+     "name": "HR-V EX-L 1.5 CVT",
+     "priceUsd": 34400,
+     "from": 34900
+    },
+    {
+     "id": "honda-ridgeline_rtl_3_5_v6_awd_a_t",
+     "brand": "Honda",
+     "name": "Ridgeline RTL 3.5 V6 AWD A/T",
+     "priceUsd": 70518,
+     "from": 69198
+    },
+    {
+     "id": "honda-wr_v_ex_1_5_cvt",
+     "brand": "Honda",
+     "name": "WR-V EX 1.5 CVT",
+     "priceUsd": 28990,
+     "from": 29990
+    },
+    {
+     "id": "honda-wr_v_ex_l_1_5_cvt",
+     "brand": "Honda",
+     "name": "WR-V EX-L 1.5 CVT",
+     "priceUsd": 29900,
+     "from": 31900
+    },
+    {
+     "id": "honda-zr_v_e_hev_touring_2_0_e_cvt_2wd",
+     "brand": "Honda",
+     "name": "ZR-V e:HEV Touring 2.0 E-CVT 2WD",
+     "priceUsd": 46400,
+     "from": 45900
+    }
+   ],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-28T11:00:27+00:00",
    "runId": "20261228T110023Z",
    "dataVersion": "1adc84ebe8cb",
