@@ -1,6 +1,48 @@
 {
  "entries": [
   {
+   "at": "2026-12-30T11:00:33+00:00",
+   "runId": "20261230T110023Z",
+   "dataVersion": "b527dd6fb90a",
+   "previousVersion": "d3060f2fc396",
+   "sourceUpdatedAt": "28/12/2026",
+   "totals": {
+    "brands": 77,
+    "importers": 78,
+    "cars": 1069,
+    "models": 440,
+    "withoutModel": 76
+   },
+   "added": [
+    {
+     "id": "hyundai-palisade_hev_calligraphy_2_5_t_gdi_a_t_awd",
+     "brand": "Hyundai",
+     "name": "Palisade HEV Calligraphy 2.5 T-GDi A/T AWD",
+     "priceUsd": 109990
+    },
+    {
+     "id": "hyundai-palisade_hev_ultimate_2_5_t_gdi_a_t_awd",
+     "brand": "Hyundai",
+     "name": "Palisade HEV Ultimate 2.5 T-GDi A/T AWD",
+     "priceUsd": 99990
+    }
+   ],
+   "removed": [
+    {
+     "id": "jeep-grand_cherokee_l_summit_reserve_3_6_v6_at8_4wd",
+     "brand": "Jeep",
+     "name": "Grand Cherokee L Summit Reserve 3.6 V6 AT8 4WD",
+     "priceUsd": 169900
+    }
+   ],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-29T11:00:45+00:00",
    "runId": "20261229T110023Z",
    "dataVersion": "d3060f2fc396",
