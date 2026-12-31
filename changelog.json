@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "at": "2026-12-31T11:00:32+00:00",
+   "runId": "20261231T110023Z",
+   "dataVersion": "1eb46e2570e4",
+   "previousVersion": "b527dd6fb90a",
+   "sourceUpdatedAt": "30/12/2026",
+   "totals": {
+    "brands": 77,
+    "importers": 78,
+    "cars": 1070,
+    "models": 440,
+    "withoutModel": 77
+   },
+   "added": [
+    {
+     "id": "gwm-tank_300_hev_conqueror_2_0_gdit_4wd_9hat",
+     "brand": "GWM",
+     "name": "Tank 300 HEV Conqueror 2.0 GDIT 4WD 9HAT",
+     "priceUsd": 56990
+    }
+   ],
+   "removed": [],
+   "repriced": [],
+   "changed": [],
+   "brandsAdded": [],
+   "brandsRemoved": [],
+   "importers": [],
+   "modelsRemoved": []
+  },
+  {
    "at": "2026-12-30T11:00:33+00:00",
    "runId": "20261230T110023Z",
    "dataVersion": "b527dd6fb90a",
